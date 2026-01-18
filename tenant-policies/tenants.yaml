@@ -1,0 +1,22 @@
+tenants:
+  - tenantID: tenant-alpha
+    namespaces:
+      - alpha-dev
+      - alpha-prod
+    resourcePolicy:
+      cpu: "1"
+      memory: "1Gi"
+      pods: 2
+      services: 2
+      loadBalancers: 0
+
+  - tenantID: tenant-beta
+    namespaces:
+      - beta-dev
+      - beta-prod
+    resourcePolicy:
+      cpu: "1"
+      memory: "1Gi"
+      pods: 2
+      services: 2 
+      loadBalancers: 2
