@@ -1,17 +1,17 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: tenant-a-ns1-app
-  namespace: tenant-a-ns2
+  name: tenant-beta-prod-app
+  namespace: beta-prod
 spec:
   replicas: 2
   selector:
     matchLabels:
-      app: tenant-a-ns2-app
+      app: tenant-beta-prod-app
   template:
     metadata:
       labels:
-        app: tenant-a-ns2-app
+        app: tenant-beta-prod-app
     spec:
       containers:
       - name: nginx

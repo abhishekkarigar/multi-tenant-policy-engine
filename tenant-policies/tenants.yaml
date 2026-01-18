@@ -1,5 +1,6 @@
 tenants:
   - tenantID: tenant-alpha
+    #serviceAccoutName: tenant-alpha-sa. # need to check if SA can be added here
     namespaces:
       - alpha-dev
       - alpha-prod
@@ -11,6 +12,7 @@ tenants:
       loadBalancers: 0
 
   - tenantID: tenant-beta
+    #serviceAccoutName: tenant-beta-sa. # need to check if SA can be added here ???
     namespaces:
       - beta-dev
       - beta-prod

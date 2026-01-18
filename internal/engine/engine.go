@@ -18,6 +18,7 @@ func ApplyTenantPolicy(tp model.TenantPolicy, defaults model.ResourcePolicy) err
 		k8s.EnsureNamespace(client, ns, tp.TenantID)
 		k8s.ApplyResourceQuota(client, ns, merged)
 		k8s.ApplyDefaultDenyNP(client, ns, tp.TenantID)
+		k8s.EnforceRBAC(client, ns, tp.TenantID)
 	}
 
 	return nil
